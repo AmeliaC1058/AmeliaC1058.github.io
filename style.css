@@ -1,0 +1,73 @@
+/* This is a CSS comment.
+Always comment your work to explain what you're doing */
+
+body {
+  background-color: mediumpurple;
+  background-image: url("pics/websitebg.jpg");
+background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1 {
+  color: black;
+  font-size: 50px;
+  text-transform: uppercase;
+	 font-family: "Audiowide", sans-serif;
+}
+
+.item-section {
+  background-color: white;
+  border-radius: 10px;
+	margin-top:20px;
+	padding: 20px;
+	padding-bottom: 12px;
+}
+
+#header {
+  text-align: center;
+}
+
+#footer {
+  color: black;
+  text-align: center;
+}
+
+
+
+
+
+
+#header ul {
+	display: flex;
+	justify-content: space-between;
+}
+
+#header li {
+	list-style-type: none;
+	background-color: #8ED1D6;
+	border-radius: 5px;
+	text-align: center;
+
+}
+
+#header li a{
+	display:block;
+	padding: 12px 20px;
+	text-decoration: none;
+	color: mediumpurple;
+	text-transform: uppercase;
+}
+
+
+img{
+	padding:20px;
+}
+
+#header li:hover
+{
+	background-color: #CC8AD4;
+
+	
+	
+}
+
